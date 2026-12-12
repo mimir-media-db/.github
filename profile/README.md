@@ -21,8 +21,8 @@
 
 | Metric | Value |
 |--------|-------|
-| 🎬 Movies | 127,700 |
-| 📺 Series | 32,994 |
+| 🎬 Movies | 127,777 |
+| 📺 Series | 33,044 |
 | 👤 People | 172,962 |
 | 📅 Year Range | 2000–2026 |
 | 📁 Year Repos | 27 |
