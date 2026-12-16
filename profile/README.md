@@ -21,8 +21,8 @@
 
 | Metric | Value |
 |--------|-------|
-| 🎬 Movies | 127,991 |
-| 📺 Series | 33,198 |
+| 🎬 Movies | 128,077 |
+| 📺 Series | 33,263 |
 | 👤 People | 172,962 |
 | 📅 Year Range | 2000–2026 |
 | 📁 Year Repos | 27 |
@@ -125,5 +125,5 @@ All MMDB repositories are licensed under the [MIT License](https://opensource.or
 ---
 
 <p align="center">
-  <sub>Last auto-updated: 2026-12-15</sub>
+  <sub>Last auto-updated: 2026-12-16</sub>
 </p>
