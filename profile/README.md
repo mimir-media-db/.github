@@ -125,5 +125,5 @@ All MMDB repositories are licensed under the [MIT License](https://opensource.or
 ---
 
 <p align="center">
-  <sub>Last auto-updated: 2026-12-16</sub>
+  <sub>Last auto-updated: 2026-12-17</sub>
 </p>
